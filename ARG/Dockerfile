@@ -1,5 +1,6 @@
     ARG version
     FROM almalinux:${version:-9}
+    ARG version
     ARG course_name="Docker Training" \
         trainer_name="Ravi Reddy" \
         duration="3 days" \
